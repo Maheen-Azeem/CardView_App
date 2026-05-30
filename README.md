@@ -1,15 +1,21 @@
-# 📱 MyCardViewApp
+Student Information
+Name: Maheen Azeem
+Registration Number: 2023-ag-9575
+University: University of Agriculture, Faisalabad (UAF)
+Department: Computer Science
+Course: Mobile App Development
+#MyCardViewApp
 
 > A beginner-friendly Android app built to practice RecyclerView, CardView, and Material UI.
 
 ---
 
-## 📖 About
+##About
 Displays tech courses in a clean dark card layout. Built as a learning project during Android Development studies.
 
 ---
 
-## 📚 Courses Available
+##Courses Available
 | Course | Rating |
 |---|---|
 | Web Development | ⭐ 4.9 |
@@ -19,7 +25,7 @@ Displays tech courses in a clean dark card layout. Built as a learning project d
 
 ---
 
-## ✅ What I Learned
+## What I Learned
 - RecyclerView with CardView
 - Fragment navigation
 - Dark theme UI design
@@ -27,7 +33,7 @@ Displays tech courses in a clean dark card layout. Built as a learning project d
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 - **Language:** Kotlin
 - **UI:** CardView, RecyclerView, ConstraintLayout
 - **Min SDK:** API 21+
@@ -35,7 +41,7 @@ Displays tech courses in a clean dark card layout. Built as a learning project d
 
 ---
 
-## ⚙️ Setup
+## Setup
 1. Clone the repository
 2. Open in Android Studio
 3. Sync Gradle
@@ -43,12 +49,11 @@ Displays tech courses in a clean dark card layout. Built as a learning project d
 
 ---
 
-## 👩‍💻 Author
+## Author
 **Maheen Azeem**
-Ag No: 2023-ag-9575
 Android Development Student
 
 ---
 
-## 📌 Note
+## Note
 Enroll button is for UI practice only. No backend functionality implemented.
