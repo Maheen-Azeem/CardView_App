@@ -1,59 +1,70 @@
-Student Information
-Name: Maheen Azeem
-Registration Number: 2023-ag-9575
-University: University of Agriculture, Faisalabad (UAF)
-Department: Computer Science
-Course: Mobile App Development
-#MyCardViewApp
+#  MyCardViewApp
 
-> A beginner-friendly Android app built to practice RecyclerView, CardView, and Material UI.
+A beginner-friendly Android application built to practice **RecyclerView**, **CardView**, and **Material Design UI** components in Android development.
 
 ---
 
-##About
-Displays tech courses in a clean dark card layout. Built as a learning project during Android Development studies.
+##  Student Information
+
+**Maheen Azeem** | Registration No: **2023-AG-9575** | **Department of Computer Science**, University of Agriculture Faisalabad (UAF) | Course: **Mobile App Development**
 
 ---
 
-##Courses Available
-| Course | Rating |
-|---|---|
-| Web Development | ⭐ 4.9 |
-| AI & Machine Learning | ⭐ 4.8 |
-| Cyber Security | ⭐ 4.7 |
-| Data Science | ⭐ 4.8 |
+##  About the Project
+
+MyCardViewApp displays technology-related courses in a modern dark-themed card layout. This project was developed as part of Android Development studies to gain hands-on experience with RecyclerView, CardView, and Material Design principles.
 
 ---
 
-## What I Learned
-- RecyclerView with CardView
-- Fragment navigation
-- Dark theme UI design
-- Material Design components
+##  Available Courses
+
+| Course                | Rating |
+| --------------------- | ------ |
+| Web Development       | ⭐ 4.9  |
+| AI & Machine Learning | ⭐ 4.8  |
+| Cyber Security        | ⭐ 4.7  |
+| Data Science          | ⭐ 4.8  |
 
 ---
 
-## Tech Stack
-- **Language:** Kotlin
-- **UI:** CardView, RecyclerView, ConstraintLayout
-- **Min SDK:** API 21+
-- **IDE:** Android Studio
+##  Learning Outcomes
+
+Through this project, I learned:
+
+* Implementing RecyclerView with CardView
+* Working with Fragment Navigation
+* Designing Dark Theme User Interfaces
+* Using Material Design Components
+* Creating responsive Android layouts
 
 ---
 
-## Setup
-1. Clone the repository
-2. Open in Android Studio
-3. Sync Gradle
-4. Run on emulator or device
+##  Tech Stack
+
+* **Programming Language:** Kotlin
+* **UI Components:** RecyclerView, CardView, ConstraintLayout
+* **Minimum SDK:** API Level 21+
+* **Development Environment:** Android Studio
 
 ---
 
-## Author
+##  Installation & Setup
+
+1. Clone this repository.
+2. Open the project in Android Studio.
+3. Sync Gradle files.
+4. Run the application on an emulator or Android device.
+
+---
+
+##  Author
+
 **Maheen Azeem**
-Android Development Student
+Computer Science Student | Android Development Enthusiast
 
 ---
 
-## Note
-Enroll button is for UI practice only. No backend functionality implemented.
+##  Note
+
+The **Enroll** button is included for user interface demonstration purposes only and does not provide backend functionality.
+
