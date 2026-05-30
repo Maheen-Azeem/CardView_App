@@ -44,7 +44,8 @@ Displays tech courses in a clean dark card layout. Built as a learning project d
 ---
 
 ## 👩‍💻 Author
-**Maria Zafar**
+**Maheen Azeem**
+Ag No: 2023-ag-9575
 Android Development Student
 
 ---
